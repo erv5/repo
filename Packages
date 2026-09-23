@@ -75,7 +75,7 @@ Package: me.jjolano.shadow
 Version: 4.0.0~beta.1
 Architecture: iphoneos-arm64
 Maintainer: erv5
-Installed-Size: 289400
+Installed-Size: 288960
 Pre-Depends: dpkg
 Depends: firmware (>= 15.0), com.opa334.altlist, com.opa334.libsandy, me.jjolano.fmwk.hookkit (>= 3.0.0)
 Recommends: mobilesubstrate, preferenceloader
@@ -84,10 +84,10 @@ Conflicts: me.jjolano.shadow.beta, me.jjolano.shadow.legacy
 Replaces: me.jjolano.shadow.beta, me.jjolano.shadow.legacy
 Provides: me.jjolano.shadow.beta
 Filename: debs/me.jjolano.shadow_4.0.0~beta.1_iphoneos-arm64.deb
-Size: 289400
-MD5sum: ccdcdf5ca90fee10edc1c53fd013ddb5
-SHA1: 9ff8b3b6950544c10a31f867777b02025a662048
-SHA256: 7e24433e9b3ee90ec8fcb6f91f220c7b85faebf73aea4cfe957595c30b09e440
+Size: 288960
+MD5sum: 4a99eb19e1d870ccad3b3790d8add82c
+SHA1: b19ea591dd0f14c01c10e9309f8ce85e1156446e
+SHA256: 43840fdc7f1b9d330f5e6bd3e8c7967200110ed65986cc97d4ac58ec5847860a
 Depiction: https://repo.soardev.cc/depictions/me.jjolano.shadow/
 Section: System
 Description: A modern jailbreak detection bypass. (Beta)
