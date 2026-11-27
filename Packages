@@ -75,7 +75,7 @@ Package: me.jjolano.shadow
 Version: 4.0.0~beta.1
 Architecture: iphoneos-arm64
 Maintainer: erv5
-Installed-Size: 288960
+Installed-Size: 2136
 Pre-Depends: dpkg
 Depends: firmware (>= 15.0), com.opa334.altlist, com.opa334.libsandy, me.jjolano.fmwk.hookkit (>= 3.0.0)
 Recommends: mobilesubstrate, preferenceloader
@@ -88,11 +88,10 @@ Size: 288960
 MD5sum: 4a99eb19e1d870ccad3b3790d8add82c
 SHA1: b19ea591dd0f14c01c10e9309f8ce85e1156446e
 SHA256: 43840fdc7f1b9d330f5e6bd3e8c7967200110ed65986cc97d4ac58ec5847860a
-Depiction: https://repo.soardev.cc/depictions/me.jjolano.shadow/
 Section: System
 Description: A modern jailbreak detection bypass. (Beta)
  Fork maintained by erv5: per-app hook toggles, detector fixes.
- Based on jjolano/shadow 4.0.0.
+ Based on jjolano/shadow master (unreleased 4.0.0 line).
 Author: jjolano
 Name: Shadow
 
@@ -113,10 +112,58 @@ Size: 277018
 MD5sum: 8f6617461acd40fe6146415a35705f80
 SHA1: a2680b3e021617e5376265ab35cf9947c5fe1563
 SHA256: 69a371fcfc9f28f45803ba27d4bc10cd61cefb3ee6c19c738d2b2fa13ddeba3a
-Depiction: https://repo.soardev.cc/depictions/me.jjolano.shadow/
 Section: System
 Description: A modern jailbreak detection bypass for RootHide. (Beta)
- Fork maintained by erv5: per-app hook toggles, detector fixes.
+ Fork maintained by erv5 — per-app hook toggles, detector fixes.
  Based on jjolano/shadow 4.0.0.
 Author: jjolano
 Name: Shadow
+
+Package: me.jjolano.shadow.erv5
+Version: 4.0.2
+Architecture: iphoneos-arm64
+Maintainer: erv5
+Installed-Size: 2136
+Pre-Depends: dpkg
+Depends: firmware (>= 15.0), com.opa334.altlist, com.opa334.libsandy, me.jjolano.fmwk.hookkit (>= 3.0.0)
+Recommends: mobilesubstrate, preferenceloader
+Suggests: com.ps.injectionfoundation
+Conflicts: me.jjolano.shadow, me.jjolano.shadow.beta, me.jjolano.shadow.legacy
+Replaces: me.jjolano.shadow, me.jjolano.shadow.beta, me.jjolano.shadow.legacy
+Provides: me.jjolano.shadow, me.jjolano.shadow.beta
+Filename: debs/me.jjolano.shadow.erv5_4.0.2_iphoneos-arm64.deb
+Size: 291914
+MD5sum: aa5ed8379e797004ed8cb69c3da7f1f7
+SHA1: 2fde7158d00d01d196ed1fa2aac9e1e2ce7f0940
+SHA256: 86adf4d75508050e091c459d2d59bf53853c0a126decae8fec8ddeaa435b6ca4
+Section: System
+Description: A modern jailbreak detection bypass. (Beta)
+ Fork maintained by erv5: per-app hook toggles, detector fixes.
+ Based on jjolano/shadow master (unreleased 4.0.0 line).
+Author: erv5 (fork of jjolano's Shadow)
+Name: Shadow
+
+Package: me.jjolano.shadow.erv5
+Version: 4.0.2
+Architecture: iphoneos-arm64e
+Maintainer: erv5
+Installed-Size: 2136
+Pre-Depends: dpkg
+Depends: firmware (>= 15.0), firmware (<< 18.0), com.opa334.altlist, com.opa334.libsandy, me.jjolano.fmwk.hookkit (>= 3.0.0)
+Recommends: mobilesubstrate, preferenceloader
+Suggests: com.ps.injectionfoundation
+Conflicts: me.jjolano.shadow, me.jjolano.shadow.beta, me.jjolano.shadow.legacy
+Replaces: me.jjolano.shadow, me.jjolano.shadow.beta, me.jjolano.shadow.legacy
+Provides: me.jjolano.shadow, me.jjolano.shadow.beta
+Filename: debs/me.jjolano.shadow.erv5_4.0.2_iphoneos-arm64e.deb
+Size: 289220
+MD5sum: d7f2fbfac4a821659ee15740bc1cbca0
+SHA1: 4402f2054e7aa7237a0337678de1d6545ca8e6ed
+SHA256: 1570e363e053359192aa5591ab8101ab31e908038fe2a16b2cfea319d6811b9f
+Section: System
+Description: A modern jailbreak detection bypass for RootHide. (Beta)
+ Fork maintained by erv5: per-app hook toggles, detector fixes.
+ Based on jjolano/shadow master (unreleased 4.0.0 line).
+Author: erv5 (fork of jjolano's Shadow)
+Name: Shadow
+

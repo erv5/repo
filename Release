@@ -3,11 +3,11 @@ Label: soardev repo
 Suite: stable
 Version: 1.0
 Codename: soardev
-Date: Fri, 11 Sep 2026 21:43:54 UTC
+Date: Fri, 27 Nov 2026 12:04:39 UTC
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: soardev repo: Shadow fork (beta) by erv5, based on jjolano/shadow master (unreleased 4.0.0 line)
+Description: soardev repo: Shadow fork (beta) by erv5, based on jjolano/shadow
 MD5Sum:
- 855c0668b5305122718fbf1e4c3a7375             5044 Packages
- 2999291b918391c03a1e1ec6abc4477d             1495 Packages.gz
- fea340eb5cfb9173a8ae1d60836c36a7             1723 Packages.bz2
+ 9957fccf430930499339b067345bb866             7129 Packages
+ 2f074c8dff94b728d8feda419c063153             1790 Packages.gz
+ d1105d8297317247408e99237a1cf949             2026 Packages.bz2
