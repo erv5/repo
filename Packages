@@ -1,14 +1,14 @@
 Package: com.erv5.polyglot
-Version: 2.1
+Version: 2.2
 Architecture: iphoneos-arm64
 Maintainer: erv5
-Installed-Size: 860
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.erv5.polyglot.engine
-Filename: debs/com.erv5.polyglot_2.1_iphoneos-arm64.deb
-Size: 29640
-MD5sum: 37ea66d837a55015a6488cbdbbd051c9
-SHA1: 570da057cd5b08f2d9ec9367575dc245635bd599
-SHA256: e4847fb5eb38e9174497e7a73abf4df23b7b959cd71483efee5acfd691bc16f3
+Installed-Size: 712
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.erv5.polyglot.engine (>= 2.1)
+Filename: debs/com.erv5.polyglot_2.2_iphoneos-arm64.deb
+Size: 42184
+MD5sum: 107589153b0e4dfaef9377ff12188529
+SHA1: 85a7633ce5bb8bec97167a43fdeead42eb1d4d1f
+SHA256: b1a6e5bea0a044f24899b328334a8558077c4a1d0f9961217001d0a97ab89009
 Section: Tweaks
 Homepage: https://repo.soardev.cc
 Description: Inline chat translator for WhatsApp, iMessage and Messenger using DeepL or Google Translate, configured from a native Settings pane. A fork of the Tranzlo translator tweak.
@@ -17,15 +17,15 @@ Icon: https://repo.soardev.cc/icons/polyglot.png
 Name: Polyglot
 
 Package: com.erv5.polyglot.engine
-Version: 2.0
+Version: 2.1
 Architecture: iphoneos-arm64
 Maintainer: erv5
-Installed-Size: 408
-Filename: debs/com.erv5.polyglot.engine_2.0_iphoneos-arm64.deb
-Size: 57370
-MD5sum: f1988060c97fd1e38c1f475a53cb8be3
-SHA1: 65a63a279f5b244f6f67c004d879df4199ddb8b3
-SHA256: a2f861fa77fd7937be157a0f05efae843e3142c599cb3d77ea6075aed60e9404
+Installed-Size: 368
+Filename: debs/com.erv5.polyglot.engine_2.1_iphoneos-arm64.deb
+Size: 54930
+MD5sum: 2a15dcb9cf1afe4bf17db751c76c7885
+SHA1: cccdcad8c76985b51b047281db2eff70497bd6fe
+SHA256: ae3ca36b545bac429eaa208769c016f4b335850f8c5e37d87d4e0fe87bf13640
 Section: Frameworks
 Description: Translation engine (DeepL / Google Translate) for Polyglot.
 Author: erv5
