@@ -1,0 +1,37 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: soardev repo
+Label: soardev repo
+Suite: stable
+Version: 1.0
+Codename: soardev
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: soardev repo: Shadow fork (beta) by erv5, based on jjolano/shadow
+Date: Mon, 14 Dec 2026 07:35:53 UTC
+SHA256:
+ 70c2adadef77f404336304e032c74f037602c5c6477e0273d4eeb825a2f6341c             8298 Packages
+ e519ec04608fde2cacf5154e0c5794f895347496b0a68086bb5236096faf1f66             2241 Packages.gz
+ 67fb0321d69942e806672840754fc3bb424bb40d6aacd4afec516d5135c7eab9             2485 Packages.bz2
+SHA512:
+ 740c3ee02854ca39c4ecbaaf227815ffc48403e0a28dfd94bde9764ac124d0ebda38753dbbe821726858703733423ecda9ab0cab9139e700881cf8c01c70e307             8298 Packages
+ 9efc9386dcfcf7e35964f223b241690085b9b33acab014eb18bf547bde121c8e34ca1fbd79f77fa80a154821b0b87bfe1db5f22bb3cbde6cd1bfa38d961d2c4c             2241 Packages.gz
+ b72d643009dad6bfda764babbe747c020b84b67599eb1431a760b31013d91f296f56636642a8a09597a5d19b3a03ba9e07ec49e1fce756f4b139bb00557cee33             2485 Packages.bz2
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAEBCAA5FiEE2jxBPJ8CzBKTamyzfSMBNYMO3BEFAmsfnFkbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMCwzAAoJEH0jATWDDtwR5sMP+wU0kP9rnuuWI39keFxi
+Fvlwrozdfys0fWRXy4pQCoZiJ/qolmL2wmjRjlriQ0s52EPk0Yz/mhfkM8DLc7ge
+XAJ2JJKdNQ6L7/QkL8pBp+QEDq8RzLm93e6sFDNY8zcuFI/Vfc3SUF7t1hvI9LFW
+xeBP5UOyw/NIl3aCC19WnAoLwTncXt/Z7+++WJNVqGQX9vGWM6P9Zx2Q7XOLnTVD
+c0vUlnq2Lh5tOia9vycCtZ+7i151hae53QgB2+IduOzMiIFPe0XOCjjxgneGyZ8H
+NEPfALfqXuf+9wxZccBIgXasEECGzdOVpFmwlyt0KpCSxl+ewFHozkgjsvH2tndL
+/bPrDIfXYLr9K/nBH+vHKnN7i1mgJ1hI+ezYBXHNS8XiWlOZk2atsQxFQTwKQ2Rt
+h871Q8nHzAYuhQdWcCxRfqna3DSSBKAfyn2gJVxylU6J14yK4/deKCYlOJYo0i+7
+IB0I//H2Otb7MKyUHfEm3puCNpZHzIVfU6uCyXNFRvk7GiYbObrmIvmgvrLHsVr7
+innEPm5rZP/5eXL0CbzM5HXWMf72ld+bu0ByZ0Pl2oyHAwMfDJORrmMMAkM0GF6e
+HgGFmDgPBjdimjtl2M3tQqnjPj0MR2N0vEBxf8KeFzmq8CKJ8+JAhCpT1Viq6L9o
+eOe0UJhUSFpuOQK1FZRrGuBk
+=iVoV
+-----END PGP SIGNATURE-----
