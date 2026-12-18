@@ -31,6 +31,26 @@ Description: Translation engine (DeepL / Google Translate) for Polyglot.
 Author: erv5
 Name: Polyglot Engine
 
+Package: com.erv5.polyglotplus
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Maintainer: erv5
+Installed-Size: 988
+Depends: mobilesubstrate (>= 0.9.5000), com.erv5.polyglot (>= 3.9)
+Conflicts: com.erv5.polyglot.percontact, com.erv5.polyglot.percontact.prefs, com.erv5.polyglot.signalbuttonfix, com.erv5.polyglot.whatsappbuttonfix, com.erv5.polyglot.messagesbuttonfix, com.erv5.polyglot.langfallback
+Replaces: com.erv5.polyglot.percontact, com.erv5.polyglot.percontact.prefs, com.erv5.polyglot.signalbuttonfix, com.erv5.polyglot.whatsappbuttonfix, com.erv5.polyglot.messagesbuttonfix, com.erv5.polyglot.langfallback
+Filename: debs/com.erv5.polyglotplus_1.0.3_iphoneos-arm64.deb
+Size: 148352
+MD5sum: 680bfc302ecd318924478dfcb565c5d3
+SHA1: b7e4409f4494914f80f83c6b2e04a2e6cd289f62
+SHA256: 2b8d1b4848cf670c617eb0ca2298fe1f5c742114ca929d90453d01a3c79a29b4
+Section: Tweaks
+Homepage: https://repo.soardev.cc
+Description: AI Tone & Context for Polyglot. Choose AI or Off per chat, a tone, their language, and who's talking to whom so AI picks the right forms of address. Uses Polyglot's own engine, key and model; settings live inside Settings › Polyglot. Includes the Signal, WhatsApp and Messages button fixes and the language fallback.
+Author: erv5
+Icon: https://repo.soardev.cc/icons/polyglotplus.png
+Name: PolyglotPlus
+
 Package: com.opa334.altlist
 Version: 1.0.11
 Architecture: iphoneos-arm64
