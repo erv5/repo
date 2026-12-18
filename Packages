@@ -91,6 +91,26 @@ Author: erv5
 Icon: https://repo.soardev.cc/icons/polyglotplus.png
 Name: PolyglotPlus
 
+Package: com.erv5.polyglotplus
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: erv5
+Installed-Size: 1184
+Depends: mobilesubstrate (>= 0.9.5000), com.erv5.polyglot (>= 3.9)
+Conflicts: com.erv5.polyglot.percontact, com.erv5.polyglot.percontact.prefs, com.erv5.polyglot.signalbuttonfix, com.erv5.polyglot.whatsappbuttonfix, com.erv5.polyglot.messagesbuttonfix, com.erv5.polyglot.langfallback
+Replaces: com.erv5.polyglot.percontact, com.erv5.polyglot.percontact.prefs, com.erv5.polyglot.signalbuttonfix, com.erv5.polyglot.whatsappbuttonfix, com.erv5.polyglot.messagesbuttonfix, com.erv5.polyglot.langfallback
+Filename: debs/com.erv5.polyglotplus_1.1.1_iphoneos-arm64.deb
+Size: 183250
+MD5sum: 9e2c4deef952956564529473d4b05cd7
+SHA1: 84dc70e8e904164b2f14bb29ae4d5b701f7764d2
+SHA256: e616eaa173da0c7409dcfc7d519fb4acad73ec6c38ae5dcf008021934e4d166f
+Section: Tweaks
+Homepage: https://repo.soardev.cc
+Description: Per-app and per-chat translation for Polyglot. Pick the engine (Google, DeepL, AI or Off) for each app and each chat, a tone, their language, and who's talking to whom so AI picks the right forms of address. WhatsApp: per-contact settings in Contact Info and a globe on the Chats tab. Uses Polyglot's own keys and model; settings live inside Settings › Polyglot. Includes the Signal, WhatsApp and Messages button fixes and the language fallback.
+Author: erv5
+Icon: https://repo.soardev.cc/icons/polyglotplus-flat.png
+Name: PolyglotPlus
+
 Package: com.opa334.altlist
 Version: 1.0.11
 Architecture: iphoneos-arm64

@@ -6,12 +6,12 @@ Codename: soardev
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: soardev repo: Shadow fork (beta) by erv5, based on jjolano/shadow
-Date: Fri, 18 Dec 2026 03:02:44 UTC
+Date: Fri, 18 Dec 2026 03:51:12 UTC
 SHA256:
- a052ab0e7aae7410c4b2827a78a676aee31579993e3e774fb1ae2854cdb4b34e            12426 Packages
- a076f808b37dc895ca0d8b672bc2d257594c801ee43eb8aebe35b6720d0af37c             2966 Packages.gz
- 251b71f63c2f25becede05ac741c16cc5ec089b7161167ec2588a838e478ba32             3276 Packages.bz2
+ 469ebb912eb180932548db4e5eed5db40df4cafe95b53b3eca7fc0d7e015fb8c            13877 Packages
+ b0cbea4c4c25a8c952248cb18025417f8df02f2b930de34f0432b472d20706d4             3089 Packages.gz
+ 66c792a52b1459c7fae7305fea4f3b166a185d0b853819f3ba8f7dc1c4228437             3414 Packages.bz2
 SHA512:
- 3c734f87aa414fd8c8a4e7a531a815bf6c0d3a268f9210707b1550109c093fea3c9a92a12bca1eefed397d5963e63c25234c8896fcb7cdcc315c174781ed3f84            12426 Packages
- 347ea956e030a3673de5077f402e8d9c971dfa8aef97ed9bb193a1077eca11879ef31375914bf6cec14b18f0a467b97dffb1c3737dd19466abbc36ba0a7cfe15             2966 Packages.gz
- 8045af5adc43531579bb788fe1d04b176db88ccf6264e98992c449714cd3340c5398ec9ed5acfa0f872ab13d5d4f22a15b55e73ea7b06b787128b2587fe85f69             3276 Packages.bz2
+ a9c2c663ac6ea6a40187b8b6d3224fc0780c051a1c73fb340278e88d1af3ce49cace20ab082bf55a2a2c41c6390506072d3fad4695e0e1971a02e07c03909d55            13877 Packages
+ 50be57030372fa6b12a1348f0e12d6e2ad28cebdd738286c5eb5bc34f4d8088ec5f79d5bfa5587815e7251a5555bc9026d4008b9d247c332071596e284301eb0             3089 Packages.gz
+ f67e550b1eae20583e8d7a561ae12fe8feeebb0cc502199a7d16074f52d37a4abd6669ca81520fa81ae3ba49be25f768c1af1d7690c5f8effbd4a8c4527391ef             3414 Packages.bz2
