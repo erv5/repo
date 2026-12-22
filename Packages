@@ -1,19 +1,19 @@
 Package: com.erv5.polyglotplus
-Version: 1.2.0
+Version: 1.2.1
 Architecture: iphoneos-arm64
 Maintainer: erv5
-Installed-Size: 1592
+Installed-Size: 1736
 Depends: mobilesubstrate (>= 0.9.5000), com.erv5.polyglot (>= 3.9)
 Conflicts: com.erv5.polyglot.percontact, com.erv5.polyglot.percontact.prefs, com.erv5.polyglot.signalbuttonfix, com.erv5.polyglot.whatsappbuttonfix, com.erv5.polyglot.messagesbuttonfix, com.erv5.polyglot.langfallback
 Replaces: com.erv5.polyglot.percontact, com.erv5.polyglot.percontact.prefs, com.erv5.polyglot.signalbuttonfix, com.erv5.polyglot.whatsappbuttonfix, com.erv5.polyglot.messagesbuttonfix, com.erv5.polyglot.langfallback
-Filename: debs/com.erv5.polyglotplus_1.2.0_iphoneos-arm64.deb
-Size: 265220
-MD5sum: 7d600aa3db8a775c04201bc4eee1443f
-SHA1: 7b9a8d8ed3b8f0dda871f05a2d171494353df432
-SHA256: ba51b723d30fbe35ca8110b7447c6d2856564598cd8ebef3901cc87afc581936
+Filename: debs/com.erv5.polyglotplus_1.2.1_iphoneos-arm64.deb
+Size: 293172
+MD5sum: ff9a8b986bd9a35267d8a04a259a621b
+SHA1: 31a420033aeb6c1ccb4918e7f1664bb521077d41
+SHA256: fdde7d609ca5e071fd976d76928dae2eef567bbf6f7b82351dd48b850229f624
 Section: Tweaks
 Homepage: https://repo.soardev.cc
-Description: Per-app and per-chat translation for Polyglot. Pick the engine (Google, DeepL, AI or Off) for your messages and for theirs, per app and per chat; a natural tone, optional texting slang, their language, country and city, and who's talking to whom so AI picks the right forms of address. With AI, each translation sends the chat's recent messages (1-7 days, optional WhatsApp photos from the last 24 hours) to your AI service for context, never saved, and learns the shorthand each contact uses (the only thing kept, in a small file that names no chats). WhatsApp: per-contact settings in Contact Info, a globe in every chat and on the Chats tab, and translate-on-send. Uses Polyglot's own keys and model; settings live inside Settings > Polyglot.
+Description: Per-app and per-chat translation for Polyglot. Pick the engine (Google, DeepL, AI or Off) for your messages and for theirs, per app and per chat; a natural tone, optional texting slang, their language, country and city, and who's talking to whom so AI picks the right forms of address. With AI, each translation can send the chat's recent messages (1-7 days, optional WhatsApp photos from the last 24 hours) to your AI service for context, never saved. Messages context is on by default; WhatsApp context is opt-in. Learning each contact's shorthand is also opt-in and is the only thing kept, in a small file that names no chats. WhatsApp: per-contact settings in Contact Info, a globe in every chat and on the Chats tab, and translate-on-send. Uses Polyglot's own keys and model; settings live inside Settings > Polyglot.
 Author: erv5
 Icon: https://repo.soardev.cc/icons/polyglotplus-flat.png
 Name: PolyglotPlus
