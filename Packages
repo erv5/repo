@@ -1,16 +1,16 @@
 Package: com.erv5.polyglotplus
-Version: 1.2.2
+Version: 1.2.3
 Architecture: iphoneos-arm64
 Maintainer: erv5
 Installed-Size: 1736
 Depends: mobilesubstrate (>= 0.9.5000), com.erv5.polyglot (>= 3.9)
 Conflicts: com.erv5.polyglot.percontact, com.erv5.polyglot.percontact.prefs, com.erv5.polyglot.signalbuttonfix, com.erv5.polyglot.whatsappbuttonfix, com.erv5.polyglot.messagesbuttonfix, com.erv5.polyglot.langfallback
 Replaces: com.erv5.polyglot.percontact, com.erv5.polyglot.percontact.prefs, com.erv5.polyglot.signalbuttonfix, com.erv5.polyglot.whatsappbuttonfix, com.erv5.polyglot.messagesbuttonfix, com.erv5.polyglot.langfallback
-Filename: debs/com.erv5.polyglotplus_1.2.2_iphoneos-arm64.deb
-Size: 293736
-MD5sum: 4c9fb1de7bb0da426f48fd6ae9952083
-SHA1: 96a858df447a1ba79919fc067eb97937c253d312
-SHA256: 34f70028cd302e1bfa9666c28ec8589548d4251e02fd5c64084b166b3290787c
+Filename: debs/com.erv5.polyglotplus_1.2.3_iphoneos-arm64.deb
+Size: 294000
+MD5sum: 2c1dbc810fe944b033e3e4cb9203dfd9
+SHA1: 8803de00442f07eb33b4522ea7f90861bb339fb2
+SHA256: 795afb7d76c69d20f7961150ea3ab23c2f3c1c73129e02f7dc5c24a96023d27b
 Section: Tweaks
 Homepage: https://repo.soardev.cc
 Description: Per-app and per-chat translation for Polyglot. Pick the engine (Google, DeepL, AI or Off) for your messages and for theirs, per app and per chat; a natural tone, optional texting slang, their language, country and city, and who's talking to whom so AI picks the right forms of address. With AI, each translation can send the chat's recent messages (1-7 days, optional WhatsApp photos from the last 24 hours) to your AI service for context, never saved. Messages context is on by default; WhatsApp context is opt-in. Learning each contact's shorthand is also opt-in and is the only thing kept, in a small file that names no chats. WhatsApp: per-contact settings in Contact Info, a globe in every chat and on the Chats tab, and translate-on-send. Uses Polyglot's own keys and model; settings live inside Settings > Polyglot.
